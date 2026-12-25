@@ -1,0 +1,99 @@
+
+{
+    "bot_name": "ChatSphere",
+    "greetings": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening"
+    ],
+    "intents": {
+        "business_hours": {
+            "keywords": [
+                "hours",
+                "opening time",
+                "closing time",
+                "working hours",
+                "business hours",
+                "office time"
+            ],
+            "patterns": [
+                "\\bwhen.*open\\b",
+                "\\bwhen.*close\\b",
+                "\\bwhat time.*(open|close)\\b"
+            ],
+            "answer": "Our working hours are Monday through Friday, 9:00 AM to 6:00 PM IST."
+        },
+        "project_submission": {
+            "keywords": [
+                "submit project",
+                "project submission",
+                "submit my work",
+                "github link",
+                "submission process",
+                "upload project"
+            ],
+            "patterns": [
+                "\\bhow.*submit.*project\\b",
+                "\\bwhere.*submit.*project\\b"
+            ],
+            "answer": "You can submit your public GitHub repository link through your Student Workspace."
+        },
+        "certificate": {
+            "keywords": [
+                "certificate",
+                "certification",
+                "completion certificate",
+                "certificate status"
+            ],
+            "patterns": [
+                "\\bwhen.*certificate\\b",
+                "\\bhow.*get.*certificate\\b"
+            ],
+            "answer": "Certificates are reviewed and issued within 3–5 business days after your code review."
+        },
+        "internship": {
+            "keywords": [
+                "internship",
+                "intern",
+                "internship duration",
+                "training period"
+            ],
+            "patterns": [
+                "\\bwhat.*internship\\b",
+                "\\babout.*internship\\b"
+            ],
+            "answer": "An internship provides practical experience through assigned projects, learning activities, and evaluations."
+        },
+        "contact": {
+            "keywords": [
+                "contact",
+                "support",
+                "help desk",
+                "customer care",
+                "email address"
+            ],
+            "patterns": [
+                "\\bhow.*contact\\b",
+                "\\bcontact.*support\\b"
+            ],
+            "answer": "Please contact your organization's official support team or refer to your Student Workspace for contact information."
+        },
+        "thanks": {
+            "keywords": [
+                "thank you",
+                "thanks",
+                "thank"
+            ],
+            "patterns": [],
+            "answer": "You're welcome! I'm happy to help."
+        }
+    },
+    "fallback": [
+        "I'm sorry, I couldn't understand your question. Could you rephrase it?",
+        "I don't have an answer for that yet. Try asking about working hours, projects, internships, or certificates.",
+        "I'm still learning! Please ask me a question related to the available FAQs."
+    ]
+}
